@@ -2,7 +2,7 @@
     "name": "query-counter",
     "type": "module",
     "devDependencies": {
-        "@biomejs/biome": "~1.9.4",
+        "@biomejs/biome": "~2.5.5",
         "@qery/query": "~0.12.49",
         "@qery/query-server": "~0.12.49",
         "@tailwindcss/cli": "^4.1.6",
